@@ -1,0 +1,1668 @@
+{
+  "info": {
+    "_postman_id": "6dd913c9-ee51-4140-9a33-27ee76ecb182",
+    "name": "practice shop",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60464289",
+    "_collection_link": "https://go.postman.co/collection/60464289-6dd913c9-ee51-4140-9a33-27ee76ecb182?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "PA support",
+      "item": [
+        {
+          "name": "mehsul listi",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const res = pm.response.json();\nconst ids = res.items.map(p => p.id);\n\npm.collectionVariables.set(\"ProductIDs\", JSON.stringify(ids));\n// [10,9,8,7,6,5,4,3,2,1]"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productId\": 1,\n  \"quantity\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/products?page=3&pageSize=12&sort=newest",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "products"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "3"
+                },
+                {
+                  "key": "pageSize",
+                  "value": "12"
+                },
+                {
+                  "key": "sort",
+                  "value": "newest"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "sepete elave et",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU",
+                "disabled": true
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productId\": 1,\n  \"quantity\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/cart/items",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "cart",
+                "items"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "sifaris yarat",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"phone\": \"+994 50 123 45 67\",\n  \"address\": \"Baku, Nizami st. 10\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/orders",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "odenis",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"card\": {\n    \"number\": \"4242 4242 4242 4242\",\n    \"expMonth\": 12,\n    \"expYear\": 2030,\n    \"cvc\": \"123\",\n    \"holder\": \"Anna Aliyeva\"\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/orders/147/pay",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "147",
+                "pay"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "ticket",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code === 200 || pm.response.code === 201) {\n    const res = pm.response.json();\n    pm.collectionVariables.set(\"TicketID\", res.id);\n}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"subject\": \"Where is my order?\",\n  \"message\": \"Order #2 is late by a week.\",\n  \"orderId\": 2,\n  \"priority\": \"NORMAL\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/tickets",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "tickets"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "tickete cavab",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"body\": \"Thank you, we are checking.\",\n  \"internal\": false\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/tickets/9/messages",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "tickets",
+                "9",
+                "messages"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "PA order cancel",
+      "item": [
+        {
+          "name": "mehsul listi",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const res = pm.response.json();\nconst ids = res.items.map(p => p.id);\n\npm.collectionVariables.set(\"ProductIDs\", JSON.stringify(ids));\n// [10,9,8,7,6,5,4,3,2,1]"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/products?page=3&pageSize=12&sort=newest",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "products"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "3"
+                },
+                {
+                  "key": "pageSize",
+                  "value": "12"
+                },
+                {
+                  "key": "sort",
+                  "value": "newest"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "sebete elave et",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productId\": 6,\n  \"quantity\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/cart/items",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "cart",
+                "items"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "sifaris yarat",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code === 200 || pm.response.code === 201) {\n    const res = pm.response.json();\n    pm.collectionVariables.set(\"PaymentID\", res.id);\n}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"phone\": \"+994 50 123 45 67\",\n  \"address\": \"Baku, Nizami st. 10\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/orders",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "order",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"card\": {\n    \"number\": \"4242 4242 4242 4242\",\n    \"expMonth\": 12,\n    \"expYear\": 2030,\n    \"cvc\": \"123\",\n    \"holder\": \"Anna Aliyeva\"\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://desktop-99sc977.taile17cbf.ts.net:8443/api/orders/155/pay",
+              "protocol": "https",
+              "host": [
+                "desktop-99sc977",
+                "taile17cbf",
+                "ts",
+                "net"
+              ],
+              "port": "8443",
+              "path": [
+                "api",
+                "orders",
+                "155",
+                "pay"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Order Cancel",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              }
+            ],
+            "url": {
+              "raw": "https://desktop-99sc977.taile17cbf.ts.net:8443/api/orders/155/cancel",
+              "protocol": "https",
+              "host": [
+                "desktop-99sc977",
+                "taile17cbf",
+                "ts",
+                "net"
+              ],
+              "port": "8443",
+              "path": [
+                "api",
+                "orders",
+                "155",
+                "cancel"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Notifications read",
+      "item": [
+        {
+          "name": "sebete elave et",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const res = pm.response.json();\n\n// Məhsulun real id-si (6)\npm.collectionVariables.set(\"ProductID\", res.item.productId);\n\nconsole.log(\"ProductID:\", pm.collectionVariables.get(\"ProductID\"));\n\npm.test(\"Səbət məbləğləri düzgün hesablanıb\", function () {\n    const items = res.cart.items;\n    const sum = items.reduce((acc, i) => acc + i.lineTotal, 0);\n    const count = items.reduce((acc, i) => acc + i.quantity, 0);\n\n    pm.expect(res.cart.subtotal).to.be.closeTo(sum, 0.01);\n    pm.expect(res.cart.itemsCount).to.eql(count);\n    pm.expect(res.cart.total).to.be.closeTo(res.cart.subtotal - res.cart.discount, 0.01);\n});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productId\": 6,\n  \"quantity\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/cart/items",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "cart",
+                "items"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "sifairs yarat",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code === 200 || pm.response.code === 201) {\n    const res = pm.response.json();\n    pm.collectionVariables.set(\"paymentID\", res.id);\n}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"phone\": \"+994 50 123 45 67\",\n  \"address\": \"Baku, Nizami st. 10\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/orders",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "odenis",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"card\": {\n    \"number\": \"4242 4242 4242 4242\",\n    \"expMonth\": 12,\n    \"expYear\": 2030,\n    \"cvc\": \"123\",\n    \"holder\": \"Anna Aliyeva\"\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/orders/161/pay",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "161",
+                "pay"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "notification",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const res = pm.response.json();\n\n// 1. Birinci (ən yeni) bildirişin id-si (88)\npm.collectionVariables.set(\"NotificationID\", res.items[0].id);\n\n// 2. Bütün bildiriş id-ləri massiv kimi\nconst allIds = res.items.map(n => n.id);\npm.collectionVariables.set(\"NotificationIDs\", JSON.stringify(allIds));\n\nconsole.log(\"NotificationID:\", pm.collectionVariables.get(\"NotificationID\"));\nconsole.log(\"NotificationIDs:\", pm.collectionVariables.get(\"NotificationIDs\"));\n\n\n\n// 1. Status code və ümumi struktur\npm.test(\"Status code 200-dür və response strukturu düzgündür\", function () {\n    pm.response.to.have.status(200);\n    pm.expect(res).to.have.property(\"unread\").that.is.a(\"number\");\n    pm.expect(res).to.have.property(\"items\").that.is.an(\"array\").and.is.not.empty;\n});\n\n// 2. unread sayı oxunmamış bildirişlərin real sayına bərabərdir\npm.test(\"unread sayı read:false olan bildirişlərin sayına bərabərdir\", function () {\n    const unreadCount = res.items.filter(n => n.read === false).length;\n    pm.expect(res.unread).to.eql(unreadCount);\n});\n\n// 3. Hər bildirişdə məcburi sahələr var və tipləri düzgündür\npm.test(\"Hər bildirişin sahələri və tipləri düzgündür\", function () {\n    res.items.forEach(n => {\n        pm.expect(n).to.include.all.keys(\"id\", \"kind\", \"title\", \"body\", \"link\", \"read\", \"createdAt\");\n        pm.expect(n.id).to.be.a(\"number\");\n        pm.expect(n.kind).to.be.oneOf([\"ORDER\", \"TICKET\"]);\n        pm.expect(n.read).to.be.a(\"boolean\");\n        pm.expect(new Date(n.createdAt).toString()).to.not.eql(\"Invalid Date\");\n    });\n});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/notifications",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "notifications"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "notification read",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/notifications/read-all",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "notifications",
+                "read-all"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Return Request",
+      "item": [
+        {
+          "name": "mehsul listi",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const res = pm.response.json();\nconst ids = res.items.map(p => p.id);\n\npm.collectionVariables.set(\"ProductIDs\", JSON.stringify(ids));\n// [10,9,8,7,6,5,4,3,2,1]"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/products?page=3&pageSize=12&sort=newest",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "products"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "3"
+                },
+                {
+                  "key": "pageSize",
+                  "value": "12"
+                },
+                {
+                  "key": "sort",
+                  "value": "newest"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "sebete elave",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productId\": 2,\n  \"quantity\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/cart/items",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "cart",
+                "items"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "sifaris yarat",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code === 200 || pm.response.code === 201) {\n    const res = pm.response.json();\n    pm.collectionVariables.set(\"paymentID\", res.id);\n}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"phone\": \"+994 50 123 45 67\",\n  \"address\": \"Baku, Nizami st. 10\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/orders",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "odenis",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"card\": {\n    \"number\": \"4242 4242 4242 4242\",\n    \"expMonth\": 12,\n    \"expYear\": 2030,\n    \"cvc\": \"123\",\n    \"holder\": \"Anna Aliyeva\"\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/orders/158/pay",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "158",
+                "pay"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "order qaytarilma",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"reason\": \"The size does not fit\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://desktop-99sc977.taile17cbf.ts.net:8443/api/orders/159/cancel",
+              "protocol": "https",
+              "host": [
+                "desktop-99sc977",
+                "taile17cbf",
+                "ts",
+                "net"
+              ],
+              "port": "8443",
+              "path": [
+                "api",
+                "orders",
+                "159",
+                "cancel"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "review",
+      "item": [
+        {
+          "name": "mehsul listi",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const res = pm.response.json();\nconst ids = res.items.map(p => p.id);\n\npm.collectionVariables.set(\"ProductIDs\", JSON.stringify(ids));\n// [10,9,8,7,6,5,4,3,2,1]"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/products?page=3&pageSize=12&sort=newest",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "products"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "3"
+                },
+                {
+                  "key": "pageSize",
+                  "value": "12"
+                },
+                {
+                  "key": "sort",
+                  "value": "newest"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "sebete",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiOTZlOGVlNjkwNWQxZjhjZDdmYjg0ODRlIiwiaWF0IjoxNzk2MDA2NDUxLCJleHAiOjE3OTYwMzUyNTF9.9ZQD0qFR3_2kaPOKdLO-eSIpU22KQFFFSo-xkoCoSKk"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productId\": 1,\n  \"quantity\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/cart/items",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "cart",
+                "items"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "sifaris yarat",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code === 200 || pm.response.code === 201) {\n    const res = pm.response.json();\n    pm.collectionVariables.set(\"paymentID\", res.id);\n}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiOTZlOGVlNjkwNWQxZjhjZDdmYjg0ODRlIiwiaWF0IjoxNzk2MDA2NDUxLCJleHAiOjE3OTYwMzUyNTF9.9ZQD0qFR3_2kaPOKdLO-eSIpU22KQFFFSo-xkoCoSKk"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"phone\": \"+994 50 123 45 67\",\n  \"address\": \"Baku, Nizami st. 10\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/orders",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "order id",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const res = pm.response.json();\n\n// Birinci \"id\" -> root id (163)\npm.collectionVariables.set(\"paymentID\", res.id);\n\nconsole.log(\"paymentID:\", pm.collectionVariables.get(\"paymentID\"));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/orders",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "payment",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiOTZlOGVlNjkwNWQxZjhjZDdmYjg0ODRlIiwiaWF0IjoxNzk2MDA2NDUxLCJleHAiOjE3OTYwMzUyNTF9.9ZQD0qFR3_2kaPOKdLO-eSIpU22KQFFFSo-xkoCoSKk"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"card\": {\n    \"number\": \"4242 4242 4242 4242\",\n    \"expMonth\": 12,\n    \"expYear\": 2030,\n    \"cvc\": \"123\",\n    \"holder\": \"Anna Aliyeva\"\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}as/api/orders/163/pay",
+              "host": [
+                "{{baseUrl}}as"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "163",
+                "pay"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "review",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiOTZlOGVlNjkwNWQxZjhjZDdmYjg0ODRlIiwiaWF0IjoxNzk2MDA2NDUxLCJleHAiOjE3OTYwMzUyNTF9.9ZQD0qFR3_2kaPOKdLO-eSIpU22KQFFFSo-xkoCoSKk"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"rating\": 5,\n  \"comment\": \"wow\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/products/5/reviews",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "products",
+                "5",
+                "reviews"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "wishlist",
+      "item": [
+        {
+          "name": "mehsul listi",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const res = pm.response.json();\nconst ids = res.items.map(p => p.id);\n\npm.collectionVariables.set(\"ProductIDs\", JSON.stringify(ids));\n// [10,9,8,7,6,5,4,3,2,1]"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/products?page=3&pageSize=12&sort=newest",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "products"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "3"
+                },
+                {
+                  "key": "pageSize",
+                  "value": "12"
+                },
+                {
+                  "key": "sort",
+                  "value": "newest"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "wushliste elave et",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productId\": 6\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/wishlist",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "wishlist"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "wishlistden sebete",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productId\": 6,\n  \"quantity\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/cart/items",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "cart",
+                "items"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "w den sifairs",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code === 200 || pm.response.code === 201) {\n    const res = pm.response.json();\n    pm.collectionVariables.set(\"PaymentId\", res.id);\n}\n"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"phone\": \"+994 50 123 45 67\",\n  \"address\": \"Baku, Nizami st. 10\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/orders",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "w den odenis",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoiYW5uYUBzaG9wLnRlc3QiLCJyb2xlIjoiQURNSU4iLCJuYW1lIjoiQW5uYSBBbGl5ZXZhIiwianRpIjoiYjY1OTkyMzhhMTZiYzY3ZTNmZjRmYWU4IiwiaWF0IjoxNzk1OTYwNTMzLCJleHAiOjE3OTU5ODkzMzN9.iubV2N2oxDe2RMC-UlKER30H-V8XY0Aqd7FxQcz0OEU"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"card\": {\n    \"number\": \"4242 4242 4242 4242\",\n    \"expMonth\": 12,\n    \"expYear\": 2030,\n    \"cvc\": \"123\",\n    \"holder\": \"Anna Aliyeva\"\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/orders/152/pay",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "152",
+                "pay"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": ""
+    },
+    {
+      "key": "PaymentID",
+      "value": ""
+    },
+    {
+      "value": ""
+    },
+    {
+      "value": ""
+    },
+    {
+      "key": "ProductIDs",
+      "value": ""
+    },
+    {
+      "key": "TicketID",
+      "value": ""
+    }
+  ]
+}
