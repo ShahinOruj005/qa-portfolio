@@ -103,3 +103,94 @@
 
 **Priority:** Medium
 
+
+
+---
+
+## TC-006: Add same product multiple times
+
+**Preconditions:**
+- Product is available.
+- Cart is empty.
+
+**Test Steps:**
+1. Open the product catalog.
+2. Add a product to the cart.
+3. Add the same product again.
+4. Open the cart.
+
+**Expected Result:**
+- Product quantity should be updated correctly.
+- Cart total should reflect the quantity.
+
+**Priority:** Medium
+
+---
+
+## TC-007: Verify product price in cart
+
+**Preconditions:**
+- Product is available.
+
+**Test Steps:**
+1. Open the product catalog.
+2. Note the product price.
+3. Add the product to the cart.
+4. Open the cart.
+
+**Expected Result:**
+- Product price in the cart should match the catalog price.
+
+**Priority:** High
+
+---
+
+## TC-008: Verify quantity cannot be negative
+
+**Preconditions:**
+- Product is already in the cart.
+
+**Test Steps:**
+1. Open the shopping cart.
+2. Try to enter a negative quantity.
+3. Observe the result.
+
+**Expected Result:**
+- Negative quantity should not be accepted.
+
+**Priority:** High
+
+---
+
+## TC-009: Verify cart after page refresh
+
+**Preconditions:**
+- Product is already in the cart.
+
+**Test Steps:**
+1. Open the shopping cart.
+2. Refresh the page.
+3. Check the cart contents.
+
+**Expected Result:**
+- Cart contents should remain consistent according to the application's cart persistence behavior.
+
+**Priority:** Medium
+
+---
+
+## TC-010: Verify checkout with unavailable product
+
+**Preconditions:**
+- Cart contains a product that is unavailable or out of stock.
+
+**Test Steps:**
+1. Open the shopping cart.
+2. Try to proceed to checkout.
+3. Observe the result.
+
+**Expected Result:**
+- The application should prevent ordering unavailable products and display an appropriate message.
+
+**Priority:** High
+
